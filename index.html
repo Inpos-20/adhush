@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdHush: a quieter Android phone</title>
+<meta name="description" content="AdHush blocks ads and trackers in most Android apps and websites. Blocking happens on your phone.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.7" y="3.0" width="2.6" height="18" rx="1.3"/><rect x="6.7" y="5.5" width="2.6" height="13" rx="1.3"/><rect x="10.7" y="8.0" width="2.6" height="8" rx="1.3"/><rect x="14.7" y="10.7" width="2.6" height="2.6" rx="1.3"/><rect x="18.7" y="10.7" width="2.6" height="2.6" rx="1.3"/></svg>AdHush</a>
+<nav aria-label="Main"><a href="index.html#blocks">What it blocks</a><a href="index.html#price">Price</a><a href="index.html#install">Install</a></nav></div></header>
+<main class="wrap">
+<div class="hero">
+<div>
+<div class="fade" aria-hidden="true"><i style="--i:0;--h:69%"></i><i style="--i:1;--h:83%"></i><i style="--i:2;--h:51%"></i><i style="--i:3;--h:61%"></i><i style="--i:4;--h:38%"></i><i style="--i:5;--h:45%"></i><i style="--i:6;--h:28%"></i><i style="--i:7;--h:33%"></i><i style="--i:8;--h:21%"></i><i style="--i:9;--h:25%"></i><i style="--i:10;--h:15%"></i><i style="--i:11;--h:18%"></i><i style="--i:12;--h:11%"></i><i style="--i:13;--h:14%"></i><i style="--i:14;--h:8%"></i><i style="--i:15;--h:10%"></i><i style="--i:16;--h:6%"></i><i style="--i:17;--h:7%"></i><i style="--i:18;--h:5%"></i><i style="--i:19;--h:5%"></i><i style="--i:20;--h:5%"></i><i style="--i:21;--h:5%"></i><i style="--i:22;--h:5%"></i><i style="--i:23;--h:5%"></i><i style="--i:24;--h:5%"></i><i style="--i:25;--h:5%"></i></div>
+<h1>Turn the ads down.</h1>
+<p>AdHush blocks ads and trackers in most apps and websites on your Android phone.</p>
+<a class="btn" href="AdHush-1.0.apk" download>Download for Android</a>
+<p class="small muted">Free during early access. Android 12 or later, 2.3 MB.</p>
+</div>
+<div class="phone"><img src="img/home.webp" width="720" height="1600" alt="AdHush home screen with ad blocking on, watching for 475,440 ad and tracking domains"></div>
+</div>
+<section id="blocks">
+<h2>What it blocks, and what it can’t</h2>
+<div class="two">
+<div class="box"><h3>Usually gone</h3><ul><li>Banner and pop-up ads in apps and games</li><li>Ads on news, shopping and other websites</li><li>Trackers that follow you between apps</li></ul></div>
+<div class="box"><h3>Still there</h3><ul><li>Video ads on YouTube</li><li>Sponsored posts on Instagram, X, Facebook and TikTok</li><li>Any ad that comes from the same address as the content</li></ul></div>
+</div>
+</section>
+<section class="split">
+<div class="phone"><img src="img/activity.webp" width="720" height="1600" loading="lazy" alt="Activity screen listing blocked ad servers"></div>
+<div class="facts">
+<h2>It works quietly on your phone</h2>
+<div><h3>Stops ads before they load</h3><p class="muted">When an app asks for a known ad server, AdHush answers that there’s nothing there. It checks about 475,000 addresses from public block lists, which update themselves on Wi-Fi.</p></div>
+<div><h3>Your traffic isn’t sent to us</h3><p class="muted">Android calls AdHush a VPN because that is how it can see these requests. There’s no AdHush server, and no account to create.</p></div>
+<div><h3>You can overrule it</h3><p class="muted">If blocking breaks an app, find the address in Activity and tap to allow it.</p></div>
+<div><h3>A browser comes with it</h3><p class="muted">It blocks ads and pop-ups, with tabs, bookmarks, private tabs, downloads and dark mode.</p></div>
+</div>
+</section>
+<section id="price"><div class="price">
+<h2>Price</h2><strong>Free for now</strong>
+<p>AdHush is free during early access. Later we plan to charge $1 a month or $10 a year, with a two-week free trial. You’ll only be charged if you choose to subscribe.</p>
+</div></section>
+<section id="install">
+<h2>Install it</h2>
+<ol class="steps">
+<li><div><h3>Download the app</h3><p class="muted"><a href="AdHush-1.0.apk" download>AdHush-1.0.apk</a>, 2.3 MB. It isn’t on Google Play, which doesn’t allow apps that block ads in other apps.</p></div></li>
+<li><div><h3>Open the file</h3><p class="muted">Android will ask whether your browser may install apps. You can switch that off again afterwards. If Google Play Protect offers to scan the app, let it.</p></div></li>
+<li><div><h3>Tap the power button</h3><p class="muted">Accept Android’s VPN request. Stay on Wi-Fi for a moment while the full block lists download.</p></div></li>
+</ol>
+<p class="small muted" style="margin-top:28px">To check your download, its SHA-256 is<br><code>1f824b2bba88340fcd7182523c56c7b137140da3d6e0aecfe7f6aac53bb785e4</code></p>
+</section>
+<section>
+<h2>Questions</h2>
+<div style="margin-top:24px">
+<details><summary>Can I use it with another VPN?</summary><p>No. Android runs one VPN at a time, so turning on another one turns AdHush off.</p></details>
+<details><summary>I still see ads. What can I do?</summary><p>Check that ad blocking is on and that Private DNS is set to Automatic or Off in Android’s settings. Then close and reopen the app. Some ads can’t be blocked this way.</p></details>
+<details><summary>How do I get updates?</summary><p>Download the new version from this page and install it over the old one. Your settings stay. Block lists update on their own.</p></details>
+<details><summary>How do I remove it?</summary><p>Uninstall it like any other app. That also deletes everything it stored on your phone.</p></details>
+</div>
+</section>
+
+</main>
+<footer><div class="wrap small"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>Questions: <a href="mailto:gabrielinpos12@gmail.com">gabrielinpos12@gmail.com</a></span></div></footer>
+</body>
+</html>
